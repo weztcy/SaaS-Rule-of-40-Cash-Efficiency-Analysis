@@ -1,0 +1,1293 @@
+{
+  "profiles": {
+    "companies": {
+      "table": "companies.csv",
+      "rows": 91,
+      "cols": 15,
+      "duplicate_full_rows": 0,
+      "key_columns": [
+        "cik"
+      ],
+      "duplicate_key_rows": 0,
+      "completeness_overall_pct": 100.0,
+      "missing_by_column": [
+        {
+          "column": "cik",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "ticker",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "company_name",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "sic_code",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "sic_description",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "exchange",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "fiscal_year_end_mmdd",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "filer_category",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "first_period_end",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "last_period_end",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "quarter_rows",
+          "dtype": "int64",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "rpo_quarter_ends",
+          "dtype": "int64",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "subscription_mentions_10k",
+          "dtype": "int64",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "criteria_10k_accession",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "criteria_10k_period_end",
+          "dtype": "string",
+          "non_null": 91,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        }
+      ],
+      "numeric_summary": {
+        "quarter_rows": {
+          "count": 91,
+          "mean": 29.65,
+          "std": 6.79,
+          "min": 7.0,
+          "p25": 25.0,
+          "median": 33.0,
+          "p75": 35.0,
+          "max": 37.0,
+          "iqr_outlier_count": 2,
+          "iqr_outlier_pct": 2.2,
+          "negative_count": 0
+        },
+        "rpo_quarter_ends": {
+          "count": 91,
+          "mean": 21.44,
+          "std": 11.08,
+          "min": 0.0,
+          "p25": 15.0,
+          "median": 22.0,
+          "p75": 31.0,
+          "max": 37.0,
+          "iqr_outlier_count": 0,
+          "iqr_outlier_pct": 0.0,
+          "negative_count": 0
+        },
+        "subscription_mentions_10k": {
+          "count": 91,
+          "mean": 93.99,
+          "std": 46.71,
+          "min": 24.0,
+          "p25": 63.0,
+          "median": 84.0,
+          "p75": 112.5,
+          "max": 308.0,
+          "iqr_outlier_count": 5,
+          "iqr_outlier_pct": 5.49,
+          "negative_count": 0
+        }
+      }
+    },
+    "fundamentals_annual": {
+      "table": "fundamentals_annual.csv",
+      "rows": 681,
+      "cols": 20,
+      "duplicate_full_rows": 0,
+      "key_columns": [
+        "cik",
+        "fiscal_year"
+      ],
+      "duplicate_key_rows": 0,
+      "completeness_overall_pct": 94.49,
+      "missing_by_column": [
+        {
+          "column": "cik",
+          "dtype": "string",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "ticker",
+          "dtype": "string",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "company_name",
+          "dtype": "string",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "fiscal_year",
+          "dtype": "int64",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "period_start",
+          "dtype": "string",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "period_end",
+          "dtype": "string",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "revenue_usd",
+          "dtype": "int64",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "gross_profit_usd",
+          "dtype": "float64",
+          "non_null": 626,
+          "missing_count": 55,
+          "missing_pct": 8.08
+        },
+        {
+          "column": "cost_of_revenue_usd",
+          "dtype": "float64",
+          "non_null": 662,
+          "missing_count": 19,
+          "missing_pct": 2.79
+        },
+        {
+          "column": "sales_and_marketing_expense_usd",
+          "dtype": "float64",
+          "non_null": 671,
+          "missing_count": 10,
+          "missing_pct": 1.47
+        },
+        {
+          "column": "research_and_development_expense_usd",
+          "dtype": "float64",
+          "non_null": 665,
+          "missing_count": 16,
+          "missing_pct": 2.35
+        },
+        {
+          "column": "general_and_administrative_expense_usd",
+          "dtype": "float64",
+          "non_null": 663,
+          "missing_count": 18,
+          "missing_pct": 2.64
+        },
+        {
+          "column": "operating_income_usd",
+          "dtype": "float64",
+          "non_null": 674,
+          "missing_count": 7,
+          "missing_pct": 1.03
+        },
+        {
+          "column": "operating_cash_flow_usd",
+          "dtype": "int64",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "capex_ppe_usd",
+          "dtype": "float64",
+          "non_null": 661,
+          "missing_count": 20,
+          "missing_pct": 2.94
+        },
+        {
+          "column": "capitalized_software_usd",
+          "dtype": "float64",
+          "non_null": 336,
+          "missing_count": 345,
+          "missing_pct": 50.66
+        },
+        {
+          "column": "share_based_compensation_usd",
+          "dtype": "int64",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "revenue_xbrl_tag",
+          "dtype": "string",
+          "non_null": 681,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "rpo_usd",
+          "dtype": "float64",
+          "non_null": 466,
+          "missing_count": 215,
+          "missing_pct": 31.57
+        },
+        {
+          "column": "deferred_revenue_current_usd",
+          "dtype": "float64",
+          "non_null": 636,
+          "missing_count": 45,
+          "missing_pct": 6.61
+        }
+      ],
+      "numeric_summary": {
+        "fiscal_year": {
+          "count": 681,
+          "mean": 2022.11,
+          "std": 2.31,
+          "min": 2018.0,
+          "p25": 2020.0,
+          "median": 2022.0,
+          "p75": 2024.0,
+          "max": 2026.0,
+          "iqr_outlier_count": 0,
+          "iqr_outlier_pct": 0.0,
+          "negative_count": 0
+        },
+        "revenue_usd": {
+          "count": 681,
+          "mean": 1562410762.11,
+          "std": 3792843790.25,
+          "min": 34753000.0,
+          "p25": 276284000.0,
+          "median": 607571000.0,
+          "p75": 1255631000.0,
+          "max": 41525000000.0,
+          "iqr_outlier_count": 76,
+          "iqr_outlier_pct": 11.16,
+          "negative_count": 0
+        },
+        "gross_profit_usd": {
+          "count": 626,
+          "mean": 1211793674.12,
+          "std": 3090090408.4,
+          "min": 19221000.0,
+          "p25": 197667500.0,
+          "median": 442538000.0,
+          "p75": 953969500.0,
+          "max": 32255000000.0,
+          "iqr_outlier_count": 67,
+          "iqr_outlier_pct": 10.7,
+          "negative_count": 0
+        },
+        "cost_of_revenue_usd": {
+          "count": 662,
+          "mean": 367080046.83,
+          "std": 849240278.61,
+          "min": 9376000.0,
+          "p25": 73924500.0,
+          "median": 153175000.0,
+          "p75": 337761250.0,
+          "max": 9270000000.0,
+          "iqr_outlier_count": 60,
+          "iqr_outlier_pct": 9.06,
+          "negative_count": 0
+        },
+        "sales_and_marketing_expense_usd": {
+          "count": 671,
+          "mean": 546741533.53,
+          "std": 1381199032.9,
+          "min": 8377000.0,
+          "p25": 94464000.0,
+          "median": 201684000.0,
+          "p75": 465881000.0,
+          "max": 14345000000.0,
+          "iqr_outlier_count": 75,
+          "iqr_outlier_pct": 11.18,
+          "negative_count": 0
+        },
+        "research_and_development_expense_usd": {
+          "count": 665,
+          "mean": 316898664.66,
+          "std": 615228613.64,
+          "min": 4110000.0,
+          "p25": 62411000.0,
+          "median": 134876000.0,
+          "p75": 297209000.0,
+          "max": 5993000000.0,
+          "iqr_outlier_count": 77,
+          "iqr_outlier_pct": 11.58,
+          "negative_count": 0
+        },
+        "general_and_administrative_expense_usd": {
+          "count": 663,
+          "mean": 184986493.21,
+          "std": 307746663.35,
+          "min": 6722000.0,
+          "p25": 56616500.0,
+          "median": 98878000.0,
+          "p75": 194732500.0,
+          "max": 3000000000.0,
+          "iqr_outlier_count": 62,
+          "iqr_outlier_pct": 9.35,
+          "negative_count": 0
+        },
+        "operating_income_usd": {
+          "count": 674,
+          "mean": 80560639.47,
+          "std": 835612746.14,
+          "min": -1290457000.0,
+          "p25": -114918000.0,
+          "median": -34282000.0,
+          "p75": 37035000.0,
+          "max": 8706000000.0,
+          "iqr_outlier_count": 102,
+          "iqr_outlier_pct": 15.13,
+          "negative_count": 439
+        },
+        "operating_cash_flow_usd": {
+          "count": 681,
+          "mean": 407967518.36,
+          "std": 1293149764.23,
+          "min": -359436000.0,
+          "p25": 6456000.0,
+          "median": 64846000.0,
+          "p75": 283886000.0,
+          "max": 14996000000.0,
+          "iqr_outlier_count": 91,
+          "iqr_outlier_pct": 13.36,
+          "negative_count": 150
+        },
+        "capex_ppe_usd": {
+          "count": 661,
+          "mean": 41207909.23,
+          "std": 108326895.11,
+          "min": 0.0,
+          "p25": 3457000.0,
+          "median": 8959000.0,
+          "p75": 27586000.0,
+          "max": 868000000.0,
+          "iqr_outlier_count": 83,
+          "iqr_outlier_pct": 12.56,
+          "negative_count": 0
+        },
+        "capitalized_software_usd": {
+          "count": 336,
+          "mean": 14407785.71,
+          "std": 18083887.53,
+          "min": 0.0,
+          "p25": 2663000.0,
+          "median": 7467000.0,
+          "p75": 19054250.0,
+          "max": 130624000.0,
+          "iqr_outlier_count": 29,
+          "iqr_outlier_pct": 8.63,
+          "negative_count": 0
+        },
+        "share_based_compensation_usd": {
+          "count": 681,
+          "mean": 216052198.24,
+          "std": 402209419.31,
+          "min": 53000.0,
+          "p25": 30009000.0,
+          "median": 79405000.0,
+          "p75": 207696000.0,
+          "max": 3509000000.0,
+          "iqr_outlier_count": 81,
+          "iqr_outlier_pct": 11.89,
+          "negative_count": 0
+        },
+        "rpo_usd": {
+          "count": 466,
+          "mean": 2261574079.4,
+          "std": 6926158164.01,
+          "min": 200000.0,
+          "p25": 254500000.0,
+          "median": 677100000.0,
+          "p75": 1533750000.0,
+          "max": 72400000000.0,
+          "iqr_outlier_count": 44,
+          "iqr_outlier_pct": 9.44,
+          "negative_count": 0
+        },
+        "deferred_revenue_current_usd": {
+          "count": 636,
+          "mean": 715957031.45,
+          "std": 2063278709.13,
+          "min": 0.0,
+          "p25": 72763750.0,
+          "median": 224158000.0,
+          "p75": 507988000.0,
+          "max": 24317000000.0,
+          "iqr_outlier_count": 73,
+          "iqr_outlier_pct": 11.48,
+          "negative_count": 0
+        }
+      }
+    },
+    "fundamentals_quarterly": {
+      "table": "fundamentals_quarterly.csv",
+      "rows": 2698,
+      "cols": 24,
+      "duplicate_full_rows": 0,
+      "key_columns": [
+        "cik",
+        "fiscal_year",
+        "fiscal_period"
+      ],
+      "duplicate_key_rows": 0,
+      "completeness_overall_pct": 94.78,
+      "missing_by_column": [
+        {
+          "column": "cik",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "ticker",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "company_name",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "fiscal_year",
+          "dtype": "int64",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "fiscal_period",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "period_start",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "period_end",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "calendar_quarter_end",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "days_from_calendar_quarter_end",
+          "dtype": "int64",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "revenue_usd",
+          "dtype": "int64",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "gross_profit_usd",
+          "dtype": "float64",
+          "non_null": 2478,
+          "missing_count": 220,
+          "missing_pct": 8.15
+        },
+        {
+          "column": "cost_of_revenue_usd",
+          "dtype": "float64",
+          "non_null": 2612,
+          "missing_count": 86,
+          "missing_pct": 3.19
+        },
+        {
+          "column": "sales_and_marketing_expense_usd",
+          "dtype": "float64",
+          "non_null": 2645,
+          "missing_count": 53,
+          "missing_pct": 1.96
+        },
+        {
+          "column": "research_and_development_expense_usd",
+          "dtype": "float64",
+          "non_null": 2626,
+          "missing_count": 72,
+          "missing_pct": 2.67
+        },
+        {
+          "column": "general_and_administrative_expense_usd",
+          "dtype": "float64",
+          "non_null": 2601,
+          "missing_count": 97,
+          "missing_pct": 3.6
+        },
+        {
+          "column": "operating_income_usd",
+          "dtype": "float64",
+          "non_null": 2678,
+          "missing_count": 20,
+          "missing_pct": 0.74
+        },
+        {
+          "column": "operating_cash_flow_usd",
+          "dtype": "float64",
+          "non_null": 2689,
+          "missing_count": 9,
+          "missing_pct": 0.33
+        },
+        {
+          "column": "capex_ppe_usd",
+          "dtype": "float64",
+          "non_null": 2586,
+          "missing_count": 112,
+          "missing_pct": 4.15
+        },
+        {
+          "column": "capitalized_software_usd",
+          "dtype": "float64",
+          "non_null": 1187,
+          "missing_count": 1511,
+          "missing_pct": 56.0
+        },
+        {
+          "column": "share_based_compensation_usd",
+          "dtype": "float64",
+          "non_null": 2690,
+          "missing_count": 8,
+          "missing_pct": 0.3
+        },
+        {
+          "column": "rpo_usd",
+          "dtype": "float64",
+          "non_null": 1931,
+          "missing_count": 767,
+          "missing_pct": 28.43
+        },
+        {
+          "column": "deferred_revenue_current_usd",
+          "dtype": "float64",
+          "non_null": 2537,
+          "missing_count": 161,
+          "missing_pct": 5.97
+        },
+        {
+          "column": "revenue_xbrl_tag",
+          "dtype": "string",
+          "non_null": 2698,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "quarters_sum_matches_annual",
+          "dtype": "object",
+          "non_null": 2432,
+          "missing_count": 266,
+          "missing_pct": 9.86
+        }
+      ],
+      "numeric_summary": {
+        "fiscal_year": {
+          "count": 2698,
+          "mean": 2022.63,
+          "std": 2.43,
+          "min": 2018.0,
+          "p25": 2021.0,
+          "median": 2023.0,
+          "p75": 2025.0,
+          "max": 2027.0,
+          "iqr_outlier_count": 0,
+          "iqr_outlier_pct": 0.0,
+          "negative_count": 0
+        },
+        "days_from_calendar_quarter_end": {
+          "count": 2698,
+          "mean": 9.67,
+          "std": 15.1,
+          "min": -34.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 30.0,
+          "max": 34.0,
+          "iqr_outlier_count": 0,
+          "iqr_outlier_pct": 0.0,
+          "negative_count": 41
+        },
+        "revenue_usd": {
+          "count": 2698,
+          "mean": 437679036.32,
+          "std": 1027573104.56,
+          "min": 9211000.0,
+          "p25": 79778000.0,
+          "median": 171662000.0,
+          "p75": 359523000.0,
+          "max": 11345000000.0,
+          "iqr_outlier_count": 287,
+          "iqr_outlier_pct": 10.64,
+          "negative_count": 0
+        },
+        "gross_profit_usd": {
+          "count": 2478,
+          "mean": 340449654.56,
+          "std": 839691020.1,
+          "min": 5042000.0,
+          "p25": 59001000.0,
+          "median": 126231500.0,
+          "p75": 269076500.0,
+          "max": 8696000000.0,
+          "iqr_outlier_count": 257,
+          "iqr_outlier_pct": 10.37,
+          "negative_count": 0
+        },
+        "cost_of_revenue_usd": {
+          "count": 2612,
+          "mean": 102598872.13,
+          "std": 229458905.94,
+          "min": 2693000.0,
+          "p25": 20890000.0,
+          "median": 44486000.0,
+          "p75": 96144500.0,
+          "max": 2649000000.0,
+          "iqr_outlier_count": 241,
+          "iqr_outlier_pct": 9.23,
+          "negative_count": 0
+        },
+        "sales_and_marketing_expense_usd": {
+          "count": 2645,
+          "mean": 151043532.7,
+          "std": 369073857.07,
+          "min": 2074000.0,
+          "p25": 29021000.0,
+          "median": 57338000.0,
+          "p75": 128618000.0,
+          "max": 4017000000.0,
+          "iqr_outlier_count": 275,
+          "iqr_outlier_pct": 10.4,
+          "negative_count": 0
+        },
+        "research_and_development_expense_usd": {
+          "count": 2626,
+          "mean": 87478355.29,
+          "std": 165955013.57,
+          "min": 1097000.0,
+          "p25": 18184000.0,
+          "median": 37052500.0,
+          "p75": 79868500.0,
+          "max": 1687000000.0,
+          "iqr_outlier_count": 311,
+          "iqr_outlier_pct": 11.84,
+          "negative_count": 0
+        },
+        "general_and_administrative_expense_usd": {
+          "count": 2601,
+          "mean": 50750211.84,
+          "std": 82518496.69,
+          "min": 1661000.0,
+          "p25": 15698000.0,
+          "median": 26965000.0,
+          "p75": 51833000.0,
+          "max": 902000000.0,
+          "iqr_outlier_count": 244,
+          "iqr_outlier_pct": 9.38,
+          "negative_count": 0
+        },
+        "operating_income_usd": {
+          "count": 2678,
+          "mean": 28753992.91,
+          "std": 238360037.07,
+          "min": -1136780000.0,
+          "p25": -26493000.0,
+          "median": -6406500.0,
+          "p75": 17077250.0,
+          "max": 2418000000.0,
+          "iqr_outlier_count": 400,
+          "iqr_outlier_pct": 14.94,
+          "negative_count": 1627
+        },
+        "operating_cash_flow_usd": {
+          "count": 2689,
+          "mean": 117994408.33,
+          "std": 401576507.88,
+          "min": -252395000.0,
+          "p25": 2541000.0,
+          "median": 24187000.0,
+          "p75": 81413000.0,
+          "max": 6701000000.0,
+          "iqr_outlier_count": 352,
+          "iqr_outlier_pct": 13.09,
+          "negative_count": 564
+        },
+        "capex_ppe_usd": {
+          "count": 2586,
+          "mean": 11158706.5,
+          "std": 29101595.83,
+          "min": 0.0,
+          "p25": 746000.0,
+          "median": 2207500.0,
+          "p75": 7652500.0,
+          "max": 323000000.0,
+          "iqr_outlier_count": 313,
+          "iqr_outlier_pct": 12.1,
+          "negative_count": 0
+        },
+        "capitalized_software_usd": {
+          "count": 1187,
+          "mean": 4229733.78,
+          "std": 5159463.78,
+          "min": 0.0,
+          "p25": 1003500.0,
+          "median": 2532000.0,
+          "p75": 5496500.0,
+          "max": 39953000.0,
+          "iqr_outlier_count": 92,
+          "iqr_outlier_pct": 7.75,
+          "negative_count": 0
+        },
+        "share_based_compensation_usd": {
+          "count": 2690,
+          "mean": 59939466.91,
+          "std": 110061368.51,
+          "min": 0.0,
+          "p25": 9888000.0,
+          "median": 23018500.0,
+          "p75": 55818250.0,
+          "max": 1138332000.0,
+          "iqr_outlier_count": 331,
+          "iqr_outlier_pct": 12.3,
+          "negative_count": 0
+        },
+        "rpo_usd": {
+          "count": 1931,
+          "mean": 2172195935.78,
+          "std": 6469451861.47,
+          "min": 200000.0,
+          "p25": 257271500.0,
+          "median": 675000000.0,
+          "p75": 1501700000.0,
+          "max": 72400000000.0,
+          "iqr_outlier_count": 179,
+          "iqr_outlier_pct": 9.27,
+          "negative_count": 0
+        },
+        "deferred_revenue_current_usd": {
+          "count": 2537,
+          "mean": 680011261.73,
+          "std": 1790524898.74,
+          "min": 0.0,
+          "p25": 80056000.0,
+          "median": 231129000.0,
+          "p75": 502115000.0,
+          "max": 24317000000.0,
+          "iqr_outlier_count": 299,
+          "iqr_outlier_pct": 11.79,
+          "negative_count": 0
+        }
+      }
+    },
+    "fundamentals_ttm": {
+      "table": "fundamentals_ttm.csv",
+      "rows": 2414,
+      "cols": 20,
+      "duplicate_full_rows": 0,
+      "key_columns": [
+        "cik",
+        "fiscal_year",
+        "fiscal_period"
+      ],
+      "duplicate_key_rows": 0,
+      "completeness_overall_pct": 94.39,
+      "missing_by_column": [
+        {
+          "column": "cik",
+          "dtype": "string",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "ticker",
+          "dtype": "string",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "company_name",
+          "dtype": "string",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "fiscal_year",
+          "dtype": "int64",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "fiscal_period",
+          "dtype": "string",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "period_start",
+          "dtype": "string",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "period_end",
+          "dtype": "string",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "revenue_usd",
+          "dtype": "int64",
+          "non_null": 2414,
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        {
+          "column": "gross_profit_usd",
+          "dtype": "float64",
+          "non_null": 2201,
+          "missing_count": 213,
+          "missing_pct": 8.82
+        },
+        {
+          "column": "cost_of_revenue_usd",
+          "dtype": "float64",
+          "non_null": 2335,
+          "missing_count": 79,
+          "missing_pct": 3.27
+        },
+        {
+          "column": "sales_and_marketing_expense_usd",
+          "dtype": "float64",
+          "non_null": 2366,
+          "missing_count": 48,
+          "missing_pct": 1.99
+        },
+        {
+          "column": "research_and_development_expense_usd",
+          "dtype": "float64",
+          "non_null": 2350,
+          "missing_count": 64,
+          "missing_pct": 2.65
+        },
+        {
+          "column": "general_and_administrative_expense_usd",
+          "dtype": "float64",
+          "non_null": 2315,
+          "missing_count": 99,
+          "missing_pct": 4.1
+        },
+        {
+          "column": "operating_income_usd",
+          "dtype": "float64",
+          "non_null": 2393,
+          "missing_count": 21,
+          "missing_pct": 0.87
+        },
+        {
+          "column": "operating_cash_flow_usd",
+          "dtype": "float64",
+          "non_null": 2402,
+          "missing_count": 12,
+          "missing_pct": 0.5
+        },
+        {
+          "column": "capex_ppe_usd",
+          "dtype": "float64",
+          "non_null": 2280,
+          "missing_count": 134,
+          "missing_pct": 5.55
+        },
+        {
+          "column": "capitalized_software_usd",
+          "dtype": "float64",
+          "non_null": 1015,
+          "missing_count": 1399,
+          "missing_pct": 57.95
+        },
+        {
+          "column": "share_based_compensation_usd",
+          "dtype": "float64",
+          "non_null": 2400,
+          "missing_count": 14,
+          "missing_pct": 0.58
+        },
+        {
+          "column": "rpo_usd",
+          "dtype": "float64",
+          "non_null": 1839,
+          "missing_count": 575,
+          "missing_pct": 23.82
+        },
+        {
+          "column": "deferred_revenue_current_usd",
+          "dtype": "float64",
+          "non_null": 2363,
+          "missing_count": 51,
+          "missing_pct": 2.11
+        }
+      ],
+      "numeric_summary": {
+        "fiscal_year": {
+          "count": 2414,
+          "mean": 2022.98,
+          "std": 2.25,
+          "min": 2018.0,
+          "p25": 2021.0,
+          "median": 2023.0,
+          "p75": 2025.0,
+          "max": 2027.0,
+          "iqr_outlier_count": 0,
+          "iqr_outlier_pct": 0.0,
+          "negative_count": 0
+        },
+        "revenue_usd": {
+          "count": 2414,
+          "mean": 1768003741.92,
+          "std": 4094095735.4,
+          "min": 38772000.0,
+          "p25": 332800250.0,
+          "median": 702571000.0,
+          "p75": 1462177500.0,
+          "max": 43938000000.0,
+          "iqr_outlier_count": 256,
+          "iqr_outlier_pct": 10.6,
+          "negative_count": 0
+        },
+        "gross_profit_usd": {
+          "count": 2201,
+          "mean": 1383123436.17,
+          "std": 3355911925.07,
+          "min": 22217000.0,
+          "p25": 246023000.0,
+          "median": 519103000.0,
+          "p75": 1095328000.0,
+          "max": 33956000000.0,
+          "iqr_outlier_count": 225,
+          "iqr_outlier_pct": 10.22,
+          "negative_count": 0
+        },
+        "cost_of_revenue_usd": {
+          "count": 2335,
+          "mean": 414680412.42,
+          "std": 915199689.54,
+          "min": 16405000.0,
+          "p25": 88289000.0,
+          "median": 181508000.0,
+          "p75": 387253500.0,
+          "max": 9982000000.0,
+          "iqr_outlier_count": 217,
+          "iqr_outlier_pct": 9.29,
+          "negative_count": 0
+        },
+        "sales_and_marketing_expense_usd": {
+          "count": 2366,
+          "mean": 613950480.98,
+          "std": 1482672104.32,
+          "min": 9669000.0,
+          "p25": 122164750.0,
+          "median": 240303000.0,
+          "p75": 525979500.0,
+          "max": 15101000000.0,
+          "iqr_outlier_count": 240,
+          "iqr_outlier_pct": 10.14,
+          "negative_count": 0
+        },
+        "research_and_development_expense_usd": {
+          "count": 2350,
+          "mean": 353256757.02,
+          "std": 657172780.42,
+          "min": 5164000.0,
+          "p25": 76188500.0,
+          "median": 152363500.0,
+          "p75": 321996250.0,
+          "max": 6366000000.0,
+          "iqr_outlier_count": 278,
+          "iqr_outlier_pct": 11.83,
+          "negative_count": 0
+        },
+        "general_and_administrative_expense_usd": {
+          "count": 2315,
+          "mean": 206305992.22,
+          "std": 329422731.32,
+          "min": 7330000.0,
+          "p25": 67336500.0,
+          "median": 111250000.0,
+          "p75": 211149500.0,
+          "max": 3043000000.0,
+          "iqr_outlier_count": 221,
+          "iqr_outlier_pct": 9.55,
+          "negative_count": 0
+        },
+        "operating_income_usd": {
+          "count": 2393,
+          "mean": 111150065.19,
+          "std": 925308247.38,
+          "min": -1586969000.0,
+          "p25": -116400000.0,
+          "median": -32010000.0,
+          "p75": 58913000.0,
+          "max": 9271000000.0,
+          "iqr_outlier_count": 346,
+          "iqr_outlier_pct": 14.46,
+          "negative_count": 1489
+        },
+        "operating_cash_flow_usd": {
+          "count": 2402,
+          "mean": 476629192.76,
+          "std": 1407936621.9,
+          "min": -334659000.0,
+          "p25": 14522250.0,
+          "median": 93296000.0,
+          "p75": 331474000.0,
+          "max": 15750000000.0,
+          "iqr_outlier_count": 317,
+          "iqr_outlier_pct": 13.2,
+          "negative_count": 407
+        },
+        "capex_ppe_usd": {
+          "count": 2280,
+          "mean": 45462622.81,
+          "std": 114949407.97,
+          "min": 0.0,
+          "p25": 3878750.0,
+          "median": 10219000.0,
+          "p75": 30333000.0,
+          "max": 922000000.0,
+          "iqr_outlier_count": 289,
+          "iqr_outlier_pct": 12.68,
+          "negative_count": 0
+        },
+        "capitalized_software_usd": {
+          "count": 1015,
+          "mean": 17595563.55,
+          "std": 19673177.36,
+          "min": 0.0,
+          "p25": 4725000.0,
+          "median": 11524000.0,
+          "p75": 23235500.0,
+          "max": 143263000.0,
+          "iqr_outlier_count": 72,
+          "iqr_outlier_pct": 7.09,
+          "negative_count": 0
+        },
+        "share_based_compensation_usd": {
+          "count": 2400,
+          "mean": 244460749.17,
+          "std": 427432343.21,
+          "min": 1777000.0,
+          "p25": 44965500.0,
+          "median": 99457000.0,
+          "p75": 235994750.0,
+          "max": 3665000000.0,
+          "iqr_outlier_count": 289,
+          "iqr_outlier_pct": 12.04,
+          "negative_count": 0
+        },
+        "rpo_usd": {
+          "count": 1839,
+          "mean": 2227034659.05,
+          "std": 6586653317.45,
+          "min": 200000.0,
+          "p25": 267884500.0,
+          "median": 697600000.0,
+          "p75": 1533500000.0,
+          "max": 72400000000.0,
+          "iqr_outlier_count": 169,
+          "iqr_outlier_pct": 9.19,
+          "negative_count": 0
+        },
+        "deferred_revenue_current_usd": {
+          "count": 2363,
+          "mean": 704438911.13,
+          "std": 1838669970.93,
+          "min": 211000.0,
+          "p25": 85820500.0,
+          "median": 242300000.0,
+          "p75": 518928500.0,
+          "max": 24317000000.0,
+          "iqr_outlier_count": 278,
+          "iqr_outlier_pct": 11.76,
+          "negative_count": 0
+        }
+      }
+    }
+  },
+  "validity_checks": {
+    "annual": {
+      "non_negative_violations": {},
+      "gross_profit_reconciliation_mismatches_gt_5k": 4,
+      "gross_profit_reconciled_rows": 618,
+      "period_start_after_end_count": 0
+    },
+    "quarterly": {
+      "non_negative_violations": {},
+      "gross_profit_reconciliation_mismatches_gt_5k": 29,
+      "gross_profit_reconciled_rows": 2435,
+      "period_start_after_end_count": 0
+    },
+    "ttm": {
+      "non_negative_violations": {},
+      "gross_profit_reconciliation_mismatches_gt_5k": 31,
+      "gross_profit_reconciled_rows": 2174,
+      "period_start_after_end_count": 0
+    }
+  },
+  "quarters_sum_matches_annual_counts": {
+    "True": 2400,
+    "<NA>": 266,
+    "False": 32
+  },
+  "recast_company_years": [
+    {
+      "ticker": "BILL",
+      "fiscal_year": 2026
+    },
+    {
+      "ticker": "BLKB",
+      "fiscal_year": 2023
+    },
+    {
+      "ticker": "BLND",
+      "fiscal_year": 2023
+    },
+    {
+      "ticker": "CCC",
+      "fiscal_year": 2022
+    },
+    {
+      "ticker": "EVCM",
+      "fiscal_year": 2023
+    },
+    {
+      "ticker": "GWRE",
+      "fiscal_year": 2018
+    },
+    {
+      "ticker": "OSPN",
+      "fiscal_year": 2018
+    },
+    {
+      "ticker": "SKIL",
+      "fiscal_year": 2026
+    }
+  ],
+  "orphan_ciks": {
+    "annual": 0,
+    "quarterly": 0,
+    "ttm": 0
+  },
+  "cleaning_interventions": {
+    "annual_gross_profit_derived_from_rev_minus_cor": 44,
+    "quarterly_gross_profit_derived_from_rev_minus_cor": 177,
+    "ttm_gross_profit_derived_from_rev_minus_cor": 161,
+    "annual_non_standard_fy_length_rows": 0,
+    "quarterly_non_standard_qtr_length_rows": 0,
+    "ttm_non_standard_ttm_length_rows": 0,
+    "recast_quarterly_rows_flagged": 32
+  }
+}

@@ -1,0 +1,83 @@
+file,column,description
+fundamentals_quarterly.csv,cik,"SEC Central Index Key of the company; integer, no leading zeros."
+fundamentals_quarterly.csv,ticker,Primary stock ticker listed by the SEC for the company; text.
+fundamentals_quarterly.csv,company_name,Company name as registered with the SEC; text.
+fundamentals_quarterly.csv,fiscal_year,Calendar year in which the company's fiscal year ends (a fiscal year ending 2027-01-31 is 2027); integer.
+fundamentals_quarterly.csv,fiscal_period,"Fiscal quarter within the fiscal year: Q1, Q2, Q3 or Q4."
+fundamentals_quarterly.csv,period_start,"First day of the quarter; date, YYYY-MM-DD."
+fundamentals_quarterly.csv,period_end,"Last day of the quarter; date, YYYY-MM-DD."
+fundamentals_quarterly.csv,calendar_quarter_end,"Calendar quarter end (31 March, 30 June, 30 September or 31 December) closest to period_end; date, YYYY-MM-DD."
+fundamentals_quarterly.csv,days_from_calendar_quarter_end,Signed number of days from calendar_quarter_end to period_end; negative when the fiscal quarter ended before that date; integer.
+fundamentals_quarterly.csv,revenue_usd,"Total revenue in the quarter; US dollars, integer."
+fundamentals_quarterly.csv,gross_profit_usd,"Gross profit in the quarter (revenue minus cost of revenue, as reported); US dollars, integer. Blank when the company does not report a gross profit total."
+fundamentals_quarterly.csv,cost_of_revenue_usd,"Cost of revenue (cost of goods and services sold) in the quarter; US dollars, positive integer. Blank when not reported as a total."
+fundamentals_quarterly.csv,sales_and_marketing_expense_usd,"Selling and marketing expense in the quarter; US dollars, positive integer. Blank when not reported as a separate line."
+fundamentals_quarterly.csv,research_and_development_expense_usd,"Research and development expense in the quarter; US dollars, positive integer. Blank when not reported as a separate line."
+fundamentals_quarterly.csv,general_and_administrative_expense_usd,"General and administrative expense in the quarter; US dollars, positive integer. Blank when not reported as a separate line."
+fundamentals_quarterly.csv,operating_income_usd,"Operating income (loss) in the quarter; US dollars, integer, negative for a loss."
+fundamentals_quarterly.csv,operating_cash_flow_usd,"Net cash provided by (used in) operating activities in the quarter; US dollars, integer, negative for cash used."
+fundamentals_quarterly.csv,capex_ppe_usd,"Cash paid for property and equipment in the quarter; US dollars, integer, positive for cash spent."
+fundamentals_quarterly.csv,capitalized_software_usd,"Cash paid to develop or purchase software that is capitalized in the quarter; US dollars, integer, positive for cash spent. Blank when the company does not report it; blank is not zero."
+fundamentals_quarterly.csv,share_based_compensation_usd,"Share-based compensation expense in the quarter; US dollars, integer."
+fundamentals_quarterly.csv,rpo_usd,"Remaining performance obligations at the period end: contracted revenue not yet recognized; US dollars, integer. Blank when the company reports no total."
+fundamentals_quarterly.csv,deferred_revenue_current_usd,"Current deferred revenue (current contract liabilities) at the period end; US dollars, integer."
+fundamentals_quarterly.csv,revenue_xbrl_tag,Name of the US-GAAP reporting concept that the revenue value comes from; text.
+fundamentals_quarterly.csv,quarters_sum_matches_annual,Whether the four quarterly revenue values of the fiscal year add up to the annual revenue value within 0.1%; true or false. Blank when the fiscal year has fewer than four quarters or no annual value.
+fundamentals_annual.csv,cik,"SEC Central Index Key of the company; integer, no leading zeros."
+fundamentals_annual.csv,ticker,Primary stock ticker listed by the SEC for the company; text.
+fundamentals_annual.csv,company_name,Company name as registered with the SEC; text.
+fundamentals_annual.csv,fiscal_year,Calendar year in which the company's fiscal year ends (a fiscal year ending 2027-01-31 is 2027); integer.
+fundamentals_annual.csv,period_start,"First day of the fiscal year; date, YYYY-MM-DD."
+fundamentals_annual.csv,period_end,"Last day of the fiscal year; date, YYYY-MM-DD."
+fundamentals_annual.csv,revenue_usd,"Total revenue in the fiscal year; US dollars, integer."
+fundamentals_annual.csv,gross_profit_usd,"Gross profit in the fiscal year (revenue minus cost of revenue, as reported); US dollars, integer. Blank when the company does not report a gross profit total."
+fundamentals_annual.csv,cost_of_revenue_usd,"Cost of revenue (cost of goods and services sold) in the fiscal year; US dollars, positive integer. Blank when not reported as a total."
+fundamentals_annual.csv,sales_and_marketing_expense_usd,"Selling and marketing expense in the fiscal year; US dollars, positive integer. Blank when not reported as a separate line."
+fundamentals_annual.csv,research_and_development_expense_usd,"Research and development expense in the fiscal year; US dollars, positive integer. Blank when not reported as a separate line."
+fundamentals_annual.csv,general_and_administrative_expense_usd,"General and administrative expense in the fiscal year; US dollars, positive integer. Blank when not reported as a separate line."
+fundamentals_annual.csv,operating_income_usd,"Operating income (loss) in the fiscal year; US dollars, integer, negative for a loss."
+fundamentals_annual.csv,operating_cash_flow_usd,"Net cash provided by (used in) operating activities in the fiscal year; US dollars, integer, negative for cash used."
+fundamentals_annual.csv,capex_ppe_usd,"Cash paid for property and equipment in the fiscal year; US dollars, integer, positive for cash spent."
+fundamentals_annual.csv,capitalized_software_usd,"Cash paid to develop or purchase software that is capitalized in the fiscal year; US dollars, integer, positive for cash spent. Blank when the company does not report it; blank is not zero."
+fundamentals_annual.csv,share_based_compensation_usd,"Share-based compensation expense in the fiscal year; US dollars, integer."
+fundamentals_annual.csv,revenue_xbrl_tag,Name of the US-GAAP reporting concept that the revenue value comes from; text.
+fundamentals_annual.csv,rpo_usd,"Remaining performance obligations at the fiscal year end: contracted revenue not yet recognized; US dollars, integer. Blank when the company reports no total."
+fundamentals_annual.csv,deferred_revenue_current_usd,"Current deferred revenue (current contract liabilities) at the fiscal year end; US dollars, integer."
+fundamentals_ttm.csv,cik,"SEC Central Index Key of the company; integer, no leading zeros."
+fundamentals_ttm.csv,ticker,Primary stock ticker listed by the SEC for the company; text.
+fundamentals_ttm.csv,company_name,Company name as registered with the SEC; text.
+fundamentals_ttm.csv,fiscal_year,Calendar year in which the company's fiscal year ends (a fiscal year ending 2027-01-31 is 2027); integer.
+fundamentals_ttm.csv,fiscal_period,"Fiscal quarter (Q1, Q2, Q3 or Q4) of the most recent of the four quarters."
+fundamentals_ttm.csv,period_start,"First day of the oldest of the four quarters; date, YYYY-MM-DD."
+fundamentals_ttm.csv,period_end,"Last day of the most recent of the four quarters; date, YYYY-MM-DD."
+fundamentals_ttm.csv,revenue_usd,"Total revenue over the four quarters ending on period_end; US dollars, integer. Blank when any of the four quarters is blank."
+fundamentals_ttm.csv,gross_profit_usd,"Gross profit over the four quarters ending on period_end (revenue minus cost of revenue, as reported); US dollars, integer. Blank when any of the four quarters is blank or the company does not report a gross profit total."
+fundamentals_ttm.csv,cost_of_revenue_usd,"Cost of revenue (cost of goods and services sold) over the four quarters ending on period_end; US dollars, positive integer. Blank when any of the four quarters is blank or not reported as a total."
+fundamentals_ttm.csv,sales_and_marketing_expense_usd,"Selling and marketing expense over the four quarters ending on period_end; US dollars, positive integer. Blank when any of the four quarters is blank or not reported as a separate line."
+fundamentals_ttm.csv,research_and_development_expense_usd,"Research and development expense over the four quarters ending on period_end; US dollars, positive integer. Blank when any of the four quarters is blank or not reported as a separate line."
+fundamentals_ttm.csv,general_and_administrative_expense_usd,"General and administrative expense over the four quarters ending on period_end; US dollars, positive integer. Blank when any of the four quarters is blank or not reported as a separate line."
+fundamentals_ttm.csv,operating_income_usd,"Operating income (loss) over the four quarters ending on period_end; US dollars, integer, negative for a loss. Blank when any of the four quarters is blank."
+fundamentals_ttm.csv,operating_cash_flow_usd,"Net cash provided by (used in) operating activities over the four quarters ending on period_end; US dollars, integer, negative for cash used. Blank when any of the four quarters is blank."
+fundamentals_ttm.csv,capex_ppe_usd,"Cash paid for property and equipment over the four quarters ending on period_end; US dollars, integer, positive for cash spent. Blank when any of the four quarters is blank."
+fundamentals_ttm.csv,capitalized_software_usd,"Cash paid to develop or purchase software that is capitalized over the four quarters ending on period_end; US dollars, integer, positive for cash spent. Blank when any of the four quarters is blank or the company does not report it; blank is not zero."
+fundamentals_ttm.csv,share_based_compensation_usd,"Share-based compensation expense over the four quarters ending on period_end; US dollars, integer. Blank when any of the four quarters is blank."
+fundamentals_ttm.csv,rpo_usd,"Remaining performance obligations at the period_end: contracted revenue not yet recognized; US dollars, integer. Blank when the company reports no total."
+fundamentals_ttm.csv,deferred_revenue_current_usd,"Current deferred revenue (current contract liabilities) at the period_end; US dollars, integer."
+companies.csv,cik,"SEC Central Index Key of the company; integer, no leading zeros."
+companies.csv,ticker,Primary stock ticker listed by the SEC for the company; text.
+companies.csv,company_name,Company name as registered with the SEC; text.
+companies.csv,sic_code,Standard Industrial Classification code assigned by the SEC to the company; four-digit integer.
+companies.csv,sic_description,Name of the SEC industry classification for sic_code; text.
+companies.csv,exchange,"Stock exchange or market where the company's shares are listed, per the SEC's current company record; text. Several values are separated by a semicolon and a space."
+companies.csv,fiscal_year_end_mmdd,"Month and day on which the company's fiscal year ends, per the SEC's current company record; four digits MMDD, for example 1231."
+companies.csv,filer_category,"Filer status the company reports to the SEC, per its current record: Large accelerated filer, Accelerated filer or Non-accelerated filer, plus Smaller reporting company and Emerging growth company where they apply; text, several values separated by a semicolon and a space."
+companies.csv,first_period_end,"Period end date of the company's earliest quarter in fundamentals_quarterly.csv; date, YYYY-MM-DD."
+companies.csv,last_period_end,"Period end date of the company's latest quarter in fundamentals_quarterly.csv; date, YYYY-MM-DD."
+companies.csv,quarter_rows,Number of quarterly rows for the company in fundamentals_quarterly.csv; integer.
+companies.csv,rpo_quarter_ends,Number of distinct period ends for which the company reported a total remaining performance obligation in SEC data; integer.
+companies.csv,subscription_mentions_10k,Number of times the word subscription appears in the Form 10-K identified by criteria_10k_accession; integer.
+companies.csv,criteria_10k_accession,SEC accession number of the Form 10-K in which subscription was counted; text in the form 0000000000-00-000000.
+companies.csv,criteria_10k_period_end,"Period end date of that Form 10-K; date, YYYY-MM-DD."
+data_dictionary.csv,file,Name of the data file that the described column belongs to; text.
+data_dictionary.csv,column,Name of the column in that file; text.
+data_dictionary.csv,description,"Meaning, unit and format of the column; text."
