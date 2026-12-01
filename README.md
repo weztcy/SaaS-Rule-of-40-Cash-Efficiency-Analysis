@@ -29,7 +29,7 @@ Following the 2020–2021 expansion cycle, institutional investors and SaaS exec
 
 ## Dataset & Data Sources
 
-All raw figures originate from official **U.S. Securities and Exchange Commission (SEC) EDGAR** interfaces—specifically the EDGAR XBRL Company Facts API (Form 10-K and 10-Q US-GAAP filings in USD), Company Submissions API, and Financial Statement Data Sets (`SIC 7370–7374`), retrieved on `2026-10-10` and refreshed on `2026-11-15`. Selection criteria and the 19 excluded non-core software firms are documented in [sources.md](sources.md) and [EXCLUSIONS.md](EXCLUSIONS.md). The Python pipeline preserves raw files untouched and produces cleaned (`*_clean.csv`) and feature-enriched (`saas_*_enriched.csv`) tables alongside structured statistical summaries.
+All raw figures originate from official **U.S. Securities and Exchange Commission (SEC) EDGAR** interfaces—specifically the EDGAR XBRL Company Facts API (Form 10-K and 10-Q US-GAAP filings in USD), Company Submissions API, and Financial Statement Data Sets (`SIC 7370–7374`), retrieved on `2026-10-10` and refreshed on `2026-11-15`. Selection criteria and the 19 excluded non-core software firms are documented in [sources.md](reports/sources.md) and [EXCLUSIONS.md](reports/EXCLUSIONS.md). The Python pipeline preserves raw files untouched and produces cleaned (`*_clean.csv`) and feature-enriched (`saas_*_enriched.csv`) tables alongside structured statistical summaries.
 
 | Dataset | Source | Period | Rows | Columns | Format |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -62,7 +62,7 @@ All raw figures originate from official **U.S. Securities and Exchange Commissio
 
 ## Analytical Workflow
 
-The analysis follows the standardized 10-stage Data Analytics workflow, with every stage documented in `reports/` and backed by reproducible Python scripts in `script/`.
+The analysis follows the standardized 10-stage Data Analytics workflow, with every stage documented in `reports/` and backed by reproducible Python scripts in `scripts/`.
 
 | No. | Workflow | Status | Documentation |
 | :---: | :--- | :--- | :--- |
@@ -79,7 +79,7 @@ The analysis follows the standardized 10-stage Data Analytics workflow, with eve
 
 ## Data Cleaning
 
-Data profiling and cleaning are executed reproducibly in [01_profile_and_clean.py](script/01_profile_and_clean.py) without modifying raw SEC EDGAR files. Across all four raw tables (`91` companies, `681` annual rows, `2,698` quarterly rows, `2,414` TTM rows), profiling verified `0` duplicate keys, `0` orphan `cik` references, `0` date ordering violations, and `0` forbidden negative expense or revenue values.
+Data profiling and cleaning are executed reproducibly in [01_profile_and_clean.py](scripts/01_profile_and_clean.py) without modifying raw SEC EDGAR files. Across all four raw tables (`91` companies, `681` annual rows, `2,698` quarterly rows, `2,414` TTM rows), profiling verified `0` duplicate keys, `0` orphan `cik` references, `0` date ordering violations, and `0` forbidden negative expense or revenue values.
 
 | Table / Field | Issue Detected | Cleaning Action Applied | Rows Affected |
 | :--- | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ Data profiling and cleaning are executed reproducibly in [01_profile_and_clean.p
 
 ## Data Transformation & Preparation
 
-Feature engineering in [02_transform.py](script/02_transform.py) merges company metadata and calendar-quarter alignments onto the cleaned tables, executes fiscal-year YoY self-joins (enforcing a `330–400` day interval and positive denominators), and constructs the 91-row `saas_company_latest.csv` snapshot paired against `2021-Q4` benchmarks (`56` matched firms).
+Feature engineering in [02_transform.py](scripts/02_transform.py) merges company metadata and calendar-quarter alignments onto the cleaned tables, executes fiscal-year YoY self-joins (enforcing a `330–400` day interval and positive denominators), and constructs the 91-row `saas_company_latest.csv` snapshot paired against `2021-Q4` benchmarks (`56` matched firms).
 
 | Derived Feature | Formula / Logic | Unit | Analytical Purpose |
 | :--- | :--- | :--- | :--- |
@@ -117,7 +117,7 @@ Feature engineering in [02_transform.py](script/02_transform.py) merges company 
 
 ## Statistical Analysis
 
-Because SaaS financial ratios and absolute revenue scales exhibit substantial skewness (e.g., `sbc_pct_rev` skewness = `4.432`, `rule_of_40_fcf` skewness = `-2.947`), [03_eda_and_analysis.py](script/03_eda_and_analysis.py) evaluates all hypotheses at $\alpha = 0.05$ using distribution-free non-parametric tests.
+Because SaaS financial ratios and absolute revenue scales exhibit substantial skewness (e.g., `sbc_pct_rev` skewness = `4.432`, `rule_of_40_fcf` skewness = `-2.947`), [03_eda_and_analysis.py](scripts/03_eda_and_analysis.py) evaluates all hypotheses at $\alpha = 0.05$ using distribution-free non-parametric tests.
 
 | Statistical Test | Comparison / Variables | Sample (`n`) | Test Statistic | p-value | Finding |
 | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -132,7 +132,7 @@ Because SaaS financial ratios and absolute revenue scales exhibit substantial sk
 | **Spearman Rank** | `sm_efficiency_ratio` vs `rule_of_40_fcf` | 83 | `rho = 0.7330` | `< 0.0001` | Go-to-market conversion efficiency strongly tracks Rule of 40 |
 
 ```python
-# Excerpt from script/03_eda_and_analysis.py — Paired Wilcoxon & Mann-Whitney U tests
+# Excerpt from scripts/03_eda_and_analysis.py — Paired Wilcoxon & Mann-Whitney U tests
 u_stat, p_val = stats.mannwhitneyu(pass_grp[metric].dropna(), fail_grp[metric].dropna(), alternative="two-sided")
 
 paired_2021 = valid_r40.dropna(subset=["fy2021_rule_of_40_fcf", "rule_of_40_fcf"]).copy()
@@ -326,13 +326,13 @@ To reproduce the complete analytical pipeline—from raw SEC EDGAR profiling and
    python -m venv .venv
    # Windows PowerShell: .venv\Scripts\Activate.ps1
    # macOS/Linux: source .venv/bin/activate
-   pip install -r script/requirements.txt
+   pip install -r scripts/requirements.txt
    ```
 2. **Run the 3-stage data profiling, transformation, and statistical analysis scripts sequentially:**
    ```bash
-   python script/01_profile_and_clean.py
-   python script/02_transform.py
-   python script/03_eda_and_analysis.py
+   python scripts/01_profile_and_clean.py
+   python scripts/02_transform.py
+   python scripts/03_eda_and_analysis.py
    ```
 3. **Start the FastAPI analytical backend service (`port 8000`):**
    ```bash
